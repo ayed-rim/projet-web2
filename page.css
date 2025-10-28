@@ -1,0 +1,92 @@
+/* Style pour le corps de la page (élément <body>) */
+body {
+    font-family: Arial, sans-serif; /* Définit la police de caractère principale (Arial, avec une police générique sans-serif en secours) */
+    background-color: #f0f0f0; /* Applique un fond gris clair à toute la page */
+    margin: 20px; /* Ajoute une marge extérieure de 20 pixels autour du contenu pour éviter qu'il touche les bords */
+}
+
+/* Style pour l'en-tête (élément <header>) */
+header {
+    text-align: center; /* Centre le texte à l'intérieur de l'en-tête, comme le titre <h1> */
+}
+
+/* Style pour le titre de niveau 1 (élément <h1>) */
+h1 {
+    color: navy; /* Définit la couleur du texte en bleu marine */
+}
+
+/* Style pour la section principale (élément <main>) */
+main {
+    max-width: 600px; /* Limite la largeur maximale du contenu à 600 pixels pour une lecture confortable */
+    margin: 0 auto; /* Centre le contenu horizontalement (0 pour haut/bas, auto pour gauche/droite) */
+}
+
+/* Style pour la liste non ordonnée (élément <ul>) */
+ul {
+    list-style-type: circle; /* Remplace les puces par des cercles pour les éléments de liste <li> */
+}
+
+/* Style pour les liens (élément <a>) */
+a {
+    color: blue; /* Définit la couleur des liens en bleu */
+    text-decoration: none; /* Supprime le soulignement par défaut des liens pour un look épuré */
+}
+
+/* Style pour les liens au survol (quand la souris passe dessus) */
+a:hover {
+    text-decoration: underline; /* Ajoute un soulignement au survol pour indiquer que le lien est interactif */
+}
+
+/* Style pour les images (élément <img>) */
+img {
+    max-width: 100%; /* Limite la largeur de l'image à 100 % de son conteneur pour éviter un débordement */
+    height: auto; /* Maintient les proportions de l'image en ajustant la hauteur automatiquement */
+    margin: 10px 0; /* Ajoute une marge de 10 pixels en haut et en bas pour espacer l'image */
+}
+
+/* Style pour la citation (élément <blockquote>) */
+blockquote {
+    border-left: 4px solid blue; /* Ajoute une bordure bleue de 4 pixels à gauche pour mettre en valeur la citation */
+    padding-left: 10px; /* Ajoute un espace de 10 pixels à gauche du texte pour l'esthétique */
+    color: #555; /* Définit la couleur du texte en gris foncé pour le différencier du reste */
+}
+
+/* Style pour la source de la citation (élément <cite>) */
+cite {
+    font-size: 0.9em; /* Réduit légèrement la taille du texte à 90 % de la taille normale */
+}
+
+/* Style pour le conteneur du formulaire (élément <div>) */
+div {
+    background-color: white; /* Applique un fond blanc pour démarquer le conteneur du reste de la page */
+    padding: 15px; /* Ajoute un espace intérieur de 15 pixels pour aérer le contenu */
+    border: 1px solid #ddd; /* Ajoute une bordure grise claire autour du conteneur */
+}
+
+/* Style pour les champs de formulaire (éléments <input>, <textarea>, <button>) */
+input, textarea, button {
+    margin: 5px; /* Ajoute une marge de 5 pixels autour de chaque élément pour les espacer */
+    padding: 5px; /* Ajoute un espace intérieur de 5 pixels pour rendre les champs plus confortables */
+    border-radius: 4px; /* Arrondit les coins des champs pour un look moderne */
+    border: 1px solid #ccc; /* Ajoute une bordure grise claire pour délimiter les champs */
+}
+
+/* Style spécifique pour le bouton (élément <button>) */
+button {
+    background-color: blue; /* Définit un fond bleu pour le bouton */
+    color: white; /* Définit la couleur du texte du bouton en blanc pour un bon contraste */
+    border: none; /* Supprime la bordure par défaut du bouton pour un style épuré */
+    cursor: pointer; /* Change le curseur en pointeur pour indiquer que le bouton est cliquable */
+}
+
+/* Style pour le bouton au survol */
+button:hover {
+    background-color: darkblue; /* Change la couleur du fond en bleu plus foncé au survol pour un effet interactif */
+}
+
+/* Style pour le pied de page (élément <footer>) */
+footer {
+    text-align: center; /* Centre le texte du pied de page */
+    margin-top: 20px; /* Ajoute une marge de 20 pixels en haut pour espacer du contenu principal */
+    color: #777; /* Définit une couleur gris clair pour le texte du pied de page */
+}
